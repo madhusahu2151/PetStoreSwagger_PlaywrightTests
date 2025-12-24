@@ -1,0 +1,30 @@
+{
+  "name": "petstore-swagger-playwright-tests",
+  "version": "1.0.0",
+  "description": "API test cases for Petstore Swagger API using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:allure": "playwright test --reporter=list,allure-playwright",
+    "allure:generate": "allure generate allure-results --clean",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results"
+  },
+  "keywords": [
+    "playwright",
+    "api-testing",
+    "petstore",
+    "swagger"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "allure-playwright": "^2.13.0"
+  }
+}
+
